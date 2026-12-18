@@ -3,7 +3,7 @@
 
 package:
   name: r-robslopes
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e96c448c7b132af9eb220ba755b95faee02fa490f25f7408e3c815e682649617
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
